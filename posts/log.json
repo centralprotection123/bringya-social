@@ -62,5 +62,13 @@
   "topic": "delivery objections: van, setup time, waiting drivers, cash; answered with BringYa Shop facts",
   "lead": "lime",
   "file": "posts/2026-11-16/business.jpg"
+ },
+ {
+  "date": "2026-11-21",
+  "audience": "customer",
+  "format": "annotated real app screen (fare screen with callouts)",
+  "topic": "upfront fare: road distance, total before booking, waiting time explained",
+  "lead": "light",
+  "file": "posts/2026-11-21/customer.jpg"
  }
 ]

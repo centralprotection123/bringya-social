@@ -1,0 +1,32 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{margin:0;box-sizing:border-box}
+body{width:1080px;height:1350px;font-family:Inter,sans-serif;background:#F4F7FF;color:#0B1B4D;position:relative;overflow:hidden}
+.blob{position:absolute;right:-260px;top:120px;width:900px;height:900px;border-radius:50%;background:#154CFE}
+h1{position:absolute;left:70px;top:70px;width:470px;font-size:76px;font-weight:900;line-height:1;letter-spacing:-.045em}
+.phone{position:absolute;left:520px;top:250px;width:440px;height:auto;background:#0B1B4D;border-radius:62px;padding:16px;box-shadow:0 50px 90px rgba(11,27,77,.35);transform:rotate(3deg)}
+.phone img{width:100%;height:auto;border-radius:46px;display:block}
+.note{position:absolute;background:#DDFB33;font-weight:800;font-size:30px;line-height:1.15;padding:22px 26px;border-radius:20px;box-shadow:0 14px 30px rgba(11,27,77,.22);width:330px}
+.note small{display:block;font-size:22px;font-weight:600;margin-top:8px;color:#3A4A7A}
+.n1{left:70px;top:400px;transform:rotate(-3deg)}
+.n2{left:70px;top:690px;transform:rotate(2deg);background:#fff}
+.n3{left:70px;top:960px;transform:rotate(-2deg)}
+.arrows{position:absolute;inset:0;pointer-events:none}
+.foot{position:absolute;left:70px;right:70px;bottom:56px;display:flex;justify-content:space-between;align-items:flex-end}
+.logo{height:54px}
+.r{text-align:right}
+.from{font-size:40px;font-weight:900}
+.fine{font-size:19px;color:#3A4A7A;margin-top:4px}
+</style></head><body>
+<div class="blob"></div>
+<h1 data-qa="text">No surprises at checkout.</h1>
+<div class="phone" data-qa="mock"><img src="../../brand/screens/customer-fare.png"></div>
+<div class="note n1" data-qa="text">Real route, real distance<small>Your fare is based on road distance</small></div>
+<div class="note n2" data-qa="text">The price, before you book<small>Total shown upfront in the app</small></div>
+<div class="note n3" data-qa="text">Waiting time? Explained<small>5-minute grace at pickup, stated right there</small></div>
+<svg class="arrows" viewBox="0 0 1080 1350"><g fill="none" stroke="#0B1B4D" stroke-width="6" stroke-linecap="round" stroke-linejoin="round">
+<path d="M402 455 C 470 445, 520 455, 572 485"/><path d="M549 484 L574 487 L562 464"/>
+<path d="M402 750 C 450 760, 500 735, 545 712"/><path d="M521 710 L547 711 L535 733"/>
+<path d="M402 1015 C 460 1010, 510 975, 545 935"/><path d="M523 940 L546 933 L547 958"/>
+</g></svg>
+<div class="foot"><img class="logo" src="../../brand/bringya-logo.png"><div class="r"><div class="from" data-qa="text">From $9.99* · bringya.ca</div><div class="fine" data-qa="text">*Extra distance and service charges may apply.</div></div></div>
+</body></html>
