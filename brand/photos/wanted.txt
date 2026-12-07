@@ -1,6 +1,5 @@
 # One photo per line: <pexels-photo-id> <file-name>
 # Push a change to this file and GitHub downloads any missing photos into brand/photos/.
 15084440 hand-holding-smartphone-apps
-12725403 smiling-courier-with-box-green-jacket
 6868272 delivery-woman-holding-packages
 5410101 florist-on-phone-in-shop
