@@ -27,3 +27,12 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - muffinpos-burger-fries-wooden-plate.jpg: https://www.pexels.com/photo/5488033/
 - muffinpos-burger-soda-wooden-table.jpg: https://www.pexels.com/photo/38896820/
 - muffinpos-cafe-counter.jpg: https://www.pexels.com/photo/14924703/
+- muffinpos-tablet-blank-bamboo-stand.jpg: https://www.pexels.com/photo/6373027/
+- muffinpos-tablet-blank-stand-plant.jpg: https://www.pexels.com/photo/6373044/
+- muffinpos-tablet-blank-stand-ornate.jpg: https://www.pexels.com/photo/6372973/
+- muffinpos-tablet-blank-rustic-table.jpg: https://www.pexels.com/photo/6373018/
+- muffinpos-tablet-blank-wooden-table.jpg: https://www.pexels.com/photo/6372960/
+- muffinpos-receipt-printer-wooden-table.jpg: https://www.pexels.com/photo/3570235/
+- muffinpos-pos-system-cafe-izmir.jpg: https://www.pexels.com/photo/38310033/
+- muffinpos-cafe-register-computer.jpg: https://www.pexels.com/photo/36724030/
+- muffinpos-pos-thermal-roll.jpg: https://www.pexels.com/photo/12935090/
