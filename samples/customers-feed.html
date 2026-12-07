@@ -1,0 +1,46 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Customers</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;background:var(--bg);color:var(--ink)}
+.canvas{position:relative;width:1080px;height:1350px;display:flex;flex-direction:column;
+  padding:64px 64px 56px 64px}
+.top{display:flex;justify-content:space-between;align-items:center;height:96px;flex:none}
+.badge{background:#fff;border-radius:22px;padding:18px 26px;display:flex;align-items:center;box-shadow:0 6px 18px rgba(11,27,77,.18)}
+.badge img{width:200px;height:auto;display:block}
+.logo-plain img{width:200px;height:auto;display:block}
+.tag{font-weight:700;font-size:26px;letter-spacing:.01em;padding:12px 22px;border-radius:999px;background:var(--pill);color:var(--pillink)}
+h1{text-wrap:balance;font-weight:800;font-size:92px;line-height:1.02;letter-spacing:-.035em;margin-top:36px}
+.sub{text-wrap:balance;font-size:34px;line-height:1.3;font-weight:500;color:var(--soft);margin-top:24px;max-width:900px}
+.stage{flex:1;display:flex;align-items:center;justify-content:center;min-height:0}
+.foot{flex:none;display:flex;justify-content:space-between;align-items:center;border-top:2px solid var(--rule);padding-top:26px;height:96px}
+.foot .cta{font-weight:700;font-size:32px}
+.foot .url{font-weight:800;font-size:32px;color:var(--accent)}
+
+body{--bg:#154CFE;--ink:#fff;--soft:#DDE6FF;--rule:rgba(255,255,255,.28);--accent:#DDFB33;--pill:#DDFB33;--pillink:#0B1B4D}
+.giftwrap{position:relative;width:560px;height:520px}
+.string{position:absolute;left:0;top:0;width:100%;height:100%}
+.gtag{position:absolute;left:70px;top:90px;width:470px;background:#fff;color:#0B1B4D;border-radius:26px;
+  padding:58px 44px 40px 96px;transform:rotate(-6deg);box-shadow:0 30px 60px rgba(5,18,70,.35),0 4px 0 #E3E9FF}
+.gtag:before{content:"";position:absolute;left:34px;top:50%;width:34px;height:34px;margin-top:-17px;border-radius:50%;
+  background:#154CFE;box-shadow:inset 0 0 0 7px #C9D4F7}
+.field{border-bottom:2px dashed #C9D4F7;padding:14px 0 12px}
+.field:last-child{border:0}
+.field small{display:block;font-size:20px;font-weight:700;color:#5B6890;letter-spacing:.08em}
+.field b{display:block;font-size:40px;font-weight:800;letter-spacing:-.02em;line-height:1.15}
+.field b.lime{display:inline-block;background:#DDFB33;padding:2px 12px;border-radius:10px;margin-top:4px}
+.ribbon{position:absolute;right:-6px;top:-30px;width:150px;height:150px}
+</style></head><body><div class="canvas">
+ <div class="top"><div class="badge"><img src="../brand/bringya-logo.png" alt="BringYa"></div><span class="tag" data-qa="text">Holiday season</span></div>
+ <h1 data-qa="text">Forgot a gift?<br>It still arrives today.</h1>
+ <div class="stage"><div class="giftwrap" data-qa="text" style="transform:scale(1.14)">
+   <svg class="string" viewBox="0 0 560 520"><path d="M120 318 C 30 250, 40 70, 170 60 C 290 52, 300 190, 120 318" fill="none" stroke="#DDFB33" stroke-width="7" stroke-linecap="round"/></svg>
+   <div class="gtag">
+     <div class="field"><small>TO</small><b>Mom, across Edmonton</b></div>
+     <div class="field"><small>FROM</small><b>Me, still at work</b></div>
+     <div class="field"><small>ARRIVES</small><b class="lime">Today</b></div>
+   </div>
+ </div></div>
+ <p class="sub" data-qa="text">Same-day delivery starting from $9.99, with a PIN on every handoff.</p>
+ <div class="foot" style="margin-top:34px"><span class="cta" data-qa="text">Book in the BringYa app</span><span class="url" data-qa="text">bringya.ca</span></div>
+</div></body></html>
