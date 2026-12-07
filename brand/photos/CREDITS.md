@@ -21,3 +21,7 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - edmonton-skyline-winter.jpg: https://www.pexels.com/photo/34639843/
 - edmonton-walterdale-bridge-night.jpg: https://www.pexels.com/photo/13356826/
 - edmonton-downtown-towers.jpg: https://www.pexels.com/photo/19204496/
+- hand-holding-smartphone-apps.jpg: https://www.pexels.com/photo/15084440/
+- smiling-courier-with-box-green-jacket.jpg: https://www.pexels.com/photo/12725403/
+- delivery-woman-holding-packages.jpg: https://www.pexels.com/photo/6868272/
+- florist-on-phone-in-shop.jpg: https://www.pexels.com/photo/5410101/
