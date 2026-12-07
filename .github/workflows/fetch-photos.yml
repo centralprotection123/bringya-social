@@ -1,0 +1,32 @@
+name: Fetch stock photos
+on:
+  push:
+    paths: ["brand/photos/wanted.txt"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: fetch-photos
+  cancel-in-progress: false
+jobs:
+  fetch:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - name: Download missing photos from Pexels
+        run: |
+          set -e
+          n=0
+          grep -vE '^\s*(#|$)' brand/photos/wanted.txt | while read -r id name; do
+            f="brand/photos/${name}.jpg"
+            [ -f "$f" ] && continue
+            curl -fsSL -A "Mozilla/5.0" -o "$f" "https://images.pexels.com/photos/${id}/pexels-photo-${id}.jpeg?auto=compress&cs=tinysrgb&w=1800" \
+              && echo "- ${name}.jpg: https://www.pexels.com/photo/${id}/" >> brand/photos/CREDITS.md \
+              && echo "got $f" || { echo "FAILED $id"; rm -f "$f"; }
+          done
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add brand/photos
+          git diff --cached --quiet || { git commit -m "Fetch stock photos"; git push; }
