@@ -25,9 +25,9 @@ body {{ font-family: B; color: #fff; position: relative; }}
 .photo::after {{ content: ''; position: absolute; inset: 0; }}
 .col {{ position: absolute; left: 64px; right: var(--R); top: var(--T); bottom: var(--B); display: flex; flex-direction: column; z-index: 2; }}
 .header {{ display: flex; justify-content: space-between; align-items: flex-start; flex: none; }}
-.logo {{ background: #fff; border-radius: 26px; padding: 14px 18px; box-shadow: 0 10px 30px rgba(0,0,0,.35); display: flex; }}
-.logo img {{ width: 180px; height: auto; display: block; }}
-.tag {{ background: {RED}; color: #fff; font-weight: 700; font-size: 24px; letter-spacing: 2.5px; padding: 14px 26px; border-radius: 10px; white-space: nowrap; margin-top: 8px; }}
+.logo {{ background: #fff; border-radius: 18px; padding: 10px 12px; box-shadow: 0 10px 30px rgba(0,0,0,.35); display: flex; }}
+.logo img {{ width: 118px; height: auto; display: block; }}
+.tag {{ background: {RED}; color: #fff; font-weight: 700; font-size: 24px; letter-spacing: 2.5px; padding: 14px 26px; border-radius: 10px; white-space: nowrap; margin-top: 4px; }}
 h1 {{ font-family: H; font-weight: 400; font-size: var(--h1); line-height: 1.05; padding-bottom: 30px; margin-bottom: -22px; letter-spacing: 1px; text-transform: uppercase; flex: none; }}
 h1 .a {{ color: {RED}; display: block; }}
 .sub {{ font-weight: 500; font-size: 32px; line-height: 1.38; color: #D9DCE1; flex: none; }}
