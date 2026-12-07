@@ -1,0 +1,42 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1920px;overflow:hidden}
+body{font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;color:#fff}
+.c{position:relative;width:1080px;height:1920px;overflow:hidden;background:var(--bg)}
+.abs{position:absolute}
+.photo{position:absolute;object-fit:cover}
+.top{position:absolute;left:64px;right:140px;top:262px;display:flex;justify-content:space-between;align-items:center;z-index:5}
+.logo{background:#fff;border-radius:22px;padding:16px 24px;box-shadow:0 10px 30px rgba(0,0,0,.22)}.logo img{width:210px;display:block}
+.pill{font-weight:700;font-size:26px;background:#DDFB33;color:#0B1B4D;padding:12px 22px;border-radius:999px}
+h1{position:absolute;left:64px;font-weight:900;line-height:.98;letter-spacing:-.045em;z-index:4}
+.card{position:absolute;background:#fff;color:#0B1B4D;border-radius:28px;box-shadow:0 26px 50px rgba(0,0,0,.28);z-index:4}
+.foot{position:absolute;left:0;right:0;bottom:0;height:calc(120px + 300px);padding-bottom:300px !important;background:#0B1B4D;display:flex;align-items:center;justify-content:space-between;padding:0 140px 0 64px;z-index:6}
+.foot .url{color:#DDFB33;font-size:32px;font-weight:800}
+.stores{display:flex;gap:12px}
+.sb{display:flex;flex-direction:column;justify-content:center;background:#000;border:2px solid #A6A6A6;border-radius:14px;padding:6px 18px 8px;color:#fff;font-size:25px;font-weight:700;line-height:1.05;height:70px}
+.sb small{font-size:14px;font-weight:500}
+.step{display:flex;gap:14px;align-items:center}
+.step i{flex:none;width:48px;height:48px;border-radius:50%;background:#154CFE;color:#fff;font-style:normal;font-weight:800;font-size:22px;display:flex;align-items:center;justify-content:center}
+.step b{display:block;font-size:27px;font-weight:800;letter-spacing:-.02em;line-height:1.1}
+.step span{display:block;font-size:20px;color:#5B6890;font-weight:500}
+.chip{position:absolute;z-index:5;background:#DDFB33;color:#0B1B4D;font-weight:800;font-size:28px;padding:14px 22px;border-radius:18px;box-shadow:0 16px 30px rgba(0,0,0,.25);display:flex;align-items:center;gap:10px;white-space:nowrap}
+.chip i{width:30px;height:30px;border-radius:50%;background:#0B1B4D;display:inline-flex;align-items:center;justify-content:center}
+.chip i:after{content:"";width:11px;height:6px;border-left:3px solid #DDFB33;border-bottom:3px solid #DDFB33;transform:rotate(-45deg) translate(1px,-1px)}
+.o{position:absolute;filter:drop-shadow(0 20px 20px rgba(11,27,77,.35));z-index:3}
+.sky{position:absolute;left:0;width:100%;height:150px;opacity:.10}
+</style></head><body><div class="c" style="--bg:#0B1B4D">
+<img class="photo" src="../../brand/photos/delivery-woman-holding-packages.jpg" style="left:0px;top:600px;width:1080px;height:900px;object-position:50% 8%;-webkit-mask-image:linear-gradient(180deg,transparent,#000 260px)">
+<div class="abs" style="left:0;right:0;top:0;height:900px;background:linear-gradient(180deg,rgba(11,27,77,1) 62%,rgba(11,27,77,0))"></div>
+<div class="abs" style="left:0;right:0;top:980px;height:520px;background:linear-gradient(180deg,rgba(11,27,77,0),rgba(11,27,77,.88))"></div>
+
+<div class="top"><div class="logo"><img src="../../brand/bringya-logo.png"></div><span class="pill" data-qa="text">Now welcoming riders</span></div>
+<h1 data-qa="text" style="top:412px;font-size:100px;width:860px">See your pay<br>before you ride.</h1>
+<div class="card" data-qa="text" style="left:64px;top:860px;width:470px;padding:26px 28px">
+  <div style="font-size:20px;font-weight:700;color:#154CFE">New job nearby</div>
+  <div style="font-size:30px;font-weight:800;letter-spacing:-.02em;margin:4px 0 14px">Pickup in your area</div>
+  <div style="background:#F4F7FF;border-radius:16px;padding:14px 18px;font-size:20px;color:#3C4A73;font-weight:600">Your payout<b style="display:block;font-size:26px;color:#0B1B4D">Shown before you accept</b></div>
+  <div style="display:flex;gap:12px;margin-top:14px"><span style="flex:1;text-align:center;border-radius:14px;padding:14px;font-size:24px;font-weight:800;background:#EEF2FD;color:#3C4A73">Decline</span><span style="flex:1;text-align:center;border-radius:14px;padding:14px;font-size:24px;font-weight:800;background:#DDFB33;color:#0B1B4D">Accept</span></div></div>
+
+<div class="chip" data-qa="text" style="left:64px;top:1360px"><i></i>Go online anytime</div><div class="chip" data-qa="text" style="left:460px;top:1360px;background:#fff"><i></i>Tips mostly yours</div>
+<div class="foot"><div class="stores"><span class="sb"><small>Download on the</small>App Store</span><span class="sb"><small>Get it on</small>Google Play</span></div><span class="url" data-qa="text">bringya.ca/become-a-rider</span></div>
+</div></body></html>
