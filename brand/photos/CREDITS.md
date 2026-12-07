@@ -22,3 +22,8 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - hand-holding-smartphone-apps.jpg: https://www.pexels.com/photo/15084440/
 - delivery-woman-holding-packages.jpg: https://www.pexels.com/photo/6868272/
 - florist-on-phone-in-shop.jpg: https://www.pexels.com/photo/5410101/
+- muffinpos-restaurant-warm-interior.jpg: https://www.pexels.com/photo/11794317/
+- muffinpos-restaurant-modern-warm.jpg: https://www.pexels.com/photo/37737840/
+- muffinpos-burger-fries-wooden-plate.jpg: https://www.pexels.com/photo/5488033/
+- muffinpos-burger-soda-wooden-table.jpg: https://www.pexels.com/photo/38896820/
+- muffinpos-cafe-counter.jpg: https://www.pexels.com/photo/14924703/
