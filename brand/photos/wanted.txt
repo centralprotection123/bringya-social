@@ -8,3 +8,12 @@
 5488033 muffinpos-burger-fries-wooden-plate
 38896820 muffinpos-burger-soda-wooden-table
 14924703 muffinpos-cafe-counter
+6373027 muffinpos-tablet-blank-bamboo-stand
+6373044 muffinpos-tablet-blank-stand-plant
+6372973 muffinpos-tablet-blank-stand-ornate
+6373018 muffinpos-tablet-blank-rustic-table
+6372960 muffinpos-tablet-blank-wooden-table
+3570235 muffinpos-receipt-printer-wooden-table
+38310033 muffinpos-pos-system-cafe-izmir
+36724030 muffinpos-cafe-register-computer
+12935090 muffinpos-pos-thermal-roll
