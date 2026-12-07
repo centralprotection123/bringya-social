@@ -1,0 +1,67 @@
+<!doctype html><html><head><meta charset="utf-8"><style>
+*{box-sizing:border-box;margin:0;padding:0}
+html,body{width:1080px;height:1350px;overflow:hidden}
+body{font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;background:#0B1B4D;color:#fff}
+.c{position:relative;width:1080px;height:1350px;overflow:hidden}
+/* big soft blue shape behind the phone */
+.blob{position:absolute;right:-180px;top:330px;width:820px;height:820px;border-radius:50%;background:#154CFE}
+.ring{position:absolute;right:-60px;top:450px;width:580px;height:580px;border-radius:50%;border:3px dashed rgba(221,251,51,.55)}
+.sky{position:absolute;left:0;bottom:120px;width:1080px;height:160px;opacity:.10}
+.top{position:absolute;left:64px;top:64px;right:64px;display:flex;justify-content:space-between;align-items:center}
+.top img{width:230px;display:block}
+.pill{font-weight:700;font-size:26px;background:#0B1B4D;color:#DDFB33;padding:12px 22px;border-radius:999px}
+h1{position:absolute;left:64px;top:200px;width:540px;font-weight:900;font-size:94px;line-height:.98;letter-spacing:-.045em}
+.price{position:absolute;left:64px;top:640px;background:#0B1B4D;color:#fff;border-radius:28px;padding:26px 32px;width:430px;
+  box-shadow:0 24px 40px rgba(11,27,77,.25)}
+.price small{display:block;font-size:26px;font-weight:600;color:#C9D4F7}
+.price b{display:block;font-size:76px;font-weight:900;letter-spacing:-.03em;line-height:1.05;color:#DDFB33}
+.price span{display:block;font-size:26px;font-weight:600;margin-top:4px}
+.feat{position:absolute;left:64px;top:920px;display:flex;flex-direction:column;gap:16px}
+.feat div{font-size:31px;font-weight:700;display:flex;align-items:center;gap:14px}
+.feat i{width:40px;height:40px;border-radius:12px;background:#0B1B4D;display:inline-flex;align-items:center;justify-content:center}
+.feat i:after{content:"";width:14px;height:8px;border-left:4px solid #DDFB33;border-bottom:4px solid #DDFB33;transform:rotate(-45deg) translate(1px,-2px)}
+/* phone */
+.phone{position:absolute;left:620px;top:250px;width:390px;height:auto;padding:14px;border-radius:58px;background:#0B1B4D;
+  transform:rotate(8deg);box-shadow:0 50px 80px rgba(5,18,70,.45),inset 0 0 0 3px #2A3B78}
+.phone img{width:100%;height:auto;display:block;border-radius:46px}
+.notch{position:absolute;top:26px;left:50%;width:110px;height:30px;margin-left:-55px;background:#0B1B4D;border-radius:20px}
+.o{position:absolute;filter:drop-shadow(0 22px 22px rgba(11,27,77,.35))}
+.foot{position:absolute;left:0;right:0;bottom:0;height:120px;background:#0B1B4D;display:flex;align-items:center;justify-content:space-between;padding:0 64px}
+.foot .cta{color:#fff;font-size:32px;font-weight:700}
+.stores{display:flex;gap:12px}
+.stores span{border:2px solid rgba(255,255,255,.5);color:#fff;border-radius:14px;padding:10px 18px;font-size:22px;font-weight:600}
+.foot .url{color:#DDFB33;font-size:34px;font-weight:800}
+.sb{display:flex;flex-direction:column;justify-content:center;background:#000;border:2px solid #A6A6A6;border-radius:14px;padding:6px 20px 8px;color:#fff;font-size:27px;font-weight:700;line-height:1.05;letter-spacing:-.01em;height:72px}
+.sb small{font-size:15px;font-weight:500;letter-spacing:.01em}</style>
+<style>
+.blob{background:#154CFE;right:-200px;top:360px}
+.ring{border-color:rgba(221,251,51,.5)}
+.sky path{fill:#fff}
+h1{color:#fff}h1 em{font-style:normal;color:#DDFB33}
+.pill{background:#DDFB33;color:#0B1B4D}
+.offer{position:absolute;left:590px;top:520px;width:420px;background:#fff;color:#0B1B4D;border-radius:34px;padding:30px;
+  transform:rotate(-5deg);box-shadow:0 50px 80px rgba(0,0,0,.5)}
+.offer .k{font-size:20px;font-weight:700;color:#154CFE}
+.offer h3{font-size:34px;font-weight:800;letter-spacing:-.02em;margin:6px 0 16px;line-height:1.1}
+.pay{background:#F4F7FF;border-radius:18px;padding:16px 20px;font-size:22px;font-weight:600;color:#3C4A73}
+.pay b{display:block;font-size:28px;color:#0B1B4D;font-weight:800}
+.btns{display:flex;gap:12px;margin-top:18px}
+.btns span{flex:1;text-align:center;border-radius:16px;padding:16px;font-size:26px;font-weight:800}
+.dec{background:#EEF2FD;color:#3C4A73}.acc{background:#DDFB33;color:#0B1B4D}
+.feat div{color:#fff}.feat i{background:#DDFB33}.feat i:after{border-color:#0B1B4D}
+.badgew{background:#fff;border-radius:22px;padding:16px 24px}.badgew img{width:220px}
+</style></head><body><div class="c">
+<div class="blob"></div><div class="ring"></div>
+<svg class="sky" viewBox="0 0 1080 220" preserveAspectRatio="none"><path d="M0 220V150h40v-30h30v30h20V90h50v130h10V60h18v-22h8v22h18v160h20V110h40v110h16V130l30-30 30 30v90h20V70h60v150h12V150h40v-40h30v110h18V40h12V10h8v30h12v180h20V120h50v100h14V90h40v130h20V140h46v80h18V100h36v120h20V60h56v160h14V150h40v70h22V110h44v110h30V160h40v60z"/></svg>
+<div class="top"><div class="badgew"><img src="../brand/bringya-logo.png" alt="BringYa"></div><span class="pill" data-qa="text">Now welcoming riders</span></div>
+<h1 data-qa="text" style="width:540px">Your hours. Your call.</h1>
+<div class="feat" data-qa="text" style="top:470px"><div><i></i>Go online when you want</div><div><i></i>See the payout first</div><div><i></i>Promos never cut your pay</div><div><i></i>Tips go mostly to you</div></div>
+<div class="offer" data-qa="text"><div class="k">New job nearby</div><h3>Pickup in your area</h3>
+ <div class="pay">Your payout<b>Shown before you accept</b></div>
+ <div class="btns"><span class="dec">Decline</span><span class="acc">Accept</span></div></div>
+<img class="o" src="../brand/3d/motor_scooter_3d.png" style="left:640px;top:250px;width:260px;transform:rotate(-4deg)">
+<img class="o" src="../brand/3d/automobile_3d.png" style="left:90px;top:800px;width:280px;transform:rotate(6deg)">
+<img class="o" src="../brand/3d/round_pushpin_3d.png" style="left:900px;top:380px;width:120px;transform:rotate(10deg)">
+<img class="o" src="../brand/3d/package_3d.png" style="left:860px;top:1000px;width:150px;transform:rotate(-8deg)">
+<div class="foot"><div class="stores"><span class="sb"><small>Download on the</small>App Store</span><span class="sb"><small>Get it on</small>Google Play</span></div><span class="url" data-qa="text">bringya.ca/become-a-rider</span></div>
+</div></body></html>
