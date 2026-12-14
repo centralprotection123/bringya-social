@@ -36,3 +36,5 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - muffinpos-pos-system-cafe-izmir.jpg: https://www.pexels.com/photo/38310033/
 - muffinpos-cafe-register-computer.jpg: https://www.pexels.com/photo/36724030/
 - muffinpos-pos-thermal-roll.jpg: https://www.pexels.com/photo/12935090/
+- muffinpos-restaurant-employee-pos.jpg: https://www.pexels.com/photo/37594404/
+- muffinpos-cashier-touchscreen.jpg: https://www.pexels.com/photo/12935066/
