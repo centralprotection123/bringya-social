@@ -17,3 +17,5 @@
 38310033 muffinpos-pos-system-cafe-izmir
 36724030 muffinpos-cafe-register-computer
 12935090 muffinpos-pos-thermal-roll
+37594404 muffinpos-restaurant-employee-pos
+12935066 muffinpos-cashier-touchscreen
