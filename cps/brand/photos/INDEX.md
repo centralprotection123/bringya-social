@@ -23,7 +23,7 @@ brands/central-protection/log docs). Never reuse a photo within 21 days. Unused 
 - cps-guard-truck-door.jpg - woman guard at SECURITY truck door
 - cps-guard-truck-vest.jpg / cps-guard-vehicle-door.jpg - guard leaning on patrol truck
 - cps-guard-truck-logo-blond.jpg / cps-guard-truck-woman-blonde.jpg / cps-guard-truck-woman-logo.jpg - guard at truck with CPS logo
-- cps-guard-driving-windshield.jpg / cps-guard-driving-patrol.jpg - guard driving (mobile patrol)
+- cps-guard-driving-windshield.jpg / cps-guard-driving-patrol.jpg - guard driving (mobile patrol); cps-guard-driving-windshield-graded.jpg = greens desaturated for winter
 - cps-guard-in-truck-seat.jpg / cps-guard-truck-seat-side.jpg / cps-guard-truck-window.jpg - guard seated in patrol truck
 ## Teams
 - cps-team-truck-garage.jpg / cps-team-five-truck-2.jpg / cps-team-five-caps-truck.jpg / cps-team-radio-truck.jpg - 5 guards with patrol truck, parkade
@@ -39,7 +39,7 @@ brands/central-protection/log docs). Never reuse a photo within 21 days. Unused 
 - cps-patrol-suv-construction.jpg / cps-patrol-car-construction.jpg - patrol vehicle at construction site
 - cps-patrol-suv-solar-farm.jpg - SUV at solar farm (industrial / remote sites)
 - cps-truck-yard-night.jpg - F-150 at truck yard at night (truck yards, night patrol)
-- cps-truck-hospital.jpg - F-150 at hospital / healthcare building
+- cps-truck-hospital.jpg - F-150 at hospital / healthcare building (crop out the small building sign at far left); cps-truck-hospital-graded.jpg = graded copy
 
 ## Excluded on purpose (do NOT use)
 - Photos with visible holstered firearms (Drive: 12.57.22 AM (26), (27), (30), (36)) - "armed guards" is a Never-say.
