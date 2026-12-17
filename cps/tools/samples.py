@@ -46,7 +46,21 @@ def header(tag):
     <div class="tag" data-qa="text">{tag}</div></div>'''
 
 
+PHONES = "587-401-3838 · 1-888-401-9555"  # owner, Dec 18: BOTH numbers on every business footer
+
+
+def footer_quote(btn="centralprotection.ca"):
+    """Business footer: 'Get a quote' + BOTH phone numbers + website button."""
+    return f'''<div class="footer"><div data-qa="text" style="display:flex;flex-direction:column;line-height:1.15">
+    <span style="color:#0C0C0E;font-weight:600;font-size:22px;letter-spacing:1px;text-transform:uppercase">Get a quote</span>
+    <span style="color:#D3141B;font-weight:700;font-size:28px;white-space:nowrap">{PHONES}</span></div>
+    <div class="btn" data-qa="text" style="font-size:27px;padding:18px 22px">{btn}</div></div>'''
+
+
 def footer(left, btn="centralprotection.ca"):
+    # Any quote footer automatically gets both numbers (587-401-3838 and 1-888-401-9555).
+    if "1-888-401-9555" in left or "587-401-3838" in left or "Get a quote" in left:
+        return footer_quote(btn)
     return f'''<div class="footer"><div class="t" data-qa="text">{left}</div><div class="btn" data-qa="text">{btn}</div></div>'''
 
 
