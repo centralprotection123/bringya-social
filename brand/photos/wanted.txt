@@ -20,6 +20,4 @@
 37594404 muffinpos-restaurant-employee-pos
 12935066 muffinpos-cashier-touchscreen
 30548311 muffinpos-coffee-shop-pos-modern
-12935048 muffinpos-cashier-pos-closeup-a
-12935074 muffinpos-cashier-pos-closeup-b
 12935047 muffinpos-empty-restaurant-counter
