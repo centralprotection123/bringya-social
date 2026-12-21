@@ -38,3 +38,7 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - muffinpos-pos-thermal-roll.jpg: https://www.pexels.com/photo/12935090/
 - muffinpos-restaurant-employee-pos.jpg: https://www.pexels.com/photo/37594404/
 - muffinpos-cashier-touchscreen.jpg: https://www.pexels.com/photo/12935066/
+- muffinpos-coffee-shop-pos-modern.jpg: https://www.pexels.com/photo/30548311/
+- muffinpos-cashier-pos-closeup-a.jpg: https://www.pexels.com/photo/12935048/
+- muffinpos-cashier-pos-closeup-b.jpg: https://www.pexels.com/photo/12935074/
+- muffinpos-empty-restaurant-counter.jpg: https://www.pexels.com/photo/12935047/
