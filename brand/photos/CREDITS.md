@@ -40,3 +40,13 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - muffinpos-cashier-touchscreen.jpg: https://www.pexels.com/photo/12935066/
 - muffinpos-coffee-shop-pos-modern.jpg: https://www.pexels.com/photo/30548311/
 - muffinpos-empty-restaurant-counter.jpg: https://www.pexels.com/photo/12935047/
+- cenlabs-microscope-man.jpg: https://www.pexels.com/photo/4033019/
+- cenlabs-microscope-woman.jpg: https://www.pexels.com/photo/6129879/
+- cenlabs-microscope-gloves-slide.jpg: https://www.pexels.com/photo/3938022/
+- cenlabs-worker-respirator-portrait.jpg: https://www.pexels.com/photo/4981769/
+- cenlabs-worker-woman-n95.jpg: https://www.pexels.com/photo/8486911/
+- cenlabs-two-workers-site.jpg: https://www.pexels.com/photo/34670929/
+- cenlabs-two-engineers-site.jpg: https://www.pexels.com/photo/8961007/
+- cenlabs-two-workers-walking.jpg: https://www.pexels.com/photo/8961255/
+- cenlabs-cpr-class.jpg: https://www.pexels.com/photo/34104785/
+- cenlabs-cpr-hands.jpg: https://www.pexels.com/photo/11655091/
