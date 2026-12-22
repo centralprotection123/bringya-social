@@ -21,3 +21,13 @@
 12935066 muffinpos-cashier-touchscreen
 30548311 muffinpos-coffee-shop-pos-modern
 12935047 muffinpos-empty-restaurant-counter
+4033019 cenlabs-microscope-man
+6129879 cenlabs-microscope-woman
+3938022 cenlabs-microscope-gloves-slide
+4981769 cenlabs-worker-respirator-portrait
+8486911 cenlabs-worker-woman-n95
+34670929 cenlabs-two-workers-site
+8961007 cenlabs-two-engineers-site
+8961255 cenlabs-two-workers-walking
+34104785 cenlabs-cpr-class
+11655091 cenlabs-cpr-hands
