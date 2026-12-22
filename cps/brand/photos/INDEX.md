@@ -11,7 +11,7 @@ brands/central-protection/log docs). Never reuse a photo within 21 days. Unused 
 - cps-guard-cap-outdoor.jpg / cps-guard-cap-graded.jpg / cps-guard-cap-outdoor-2.jpg - guard with SECURITY cap, hands on vest
 - cps-guard-cap-arms-crossed.jpg - same guard, arms crossed (summer greens)
 - cps-guard-arms-crossed-outdoor.jpg - guard arms crossed (summer greens)
-- cps-guard-smiling-building.jpg - smiling guard, parking lot + building (summer)
+- cps-guard-smiling-building.jpg - smiling guard, parking lot + residential/condo-style building (summer); cps-guard-smiling-building-graded.jpg = greens toned down for winter
 - cps-guard-site-fence.jpg - guard with glasses at construction fence
 - cps-guard-mall-portrait-glasses.jpg - guard in mall (retail)
 - cps-guard-mall-portrait-woman.jpg - woman guard in mall (retail)
