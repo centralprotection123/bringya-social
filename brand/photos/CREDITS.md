@@ -50,3 +50,6 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cenlabs-two-workers-walking.jpg: https://www.pexels.com/photo/8961255/
 - cenlabs-cpr-class.jpg: https://www.pexels.com/photo/34104785/
 - cenlabs-cpr-hands.jpg: https://www.pexels.com/photo/11655091/
+- cenlabs-winter-trees-blue.jpg: https://www.pexels.com/photo/10967302/
+- cenlabs-winter-forest-sunset.jpg: https://www.pexels.com/photo/19942402/
+- cenlabs-office-colleagues.jpg: https://www.pexels.com/photo/8297569/
