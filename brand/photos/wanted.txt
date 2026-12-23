@@ -43,11 +43,6 @@
 31945566 cenlabs-concrete-test
 8995387 cte-asphalt-paving-mountains
 9723720 cte-asphalt-rollers-forest
-4390530 cte-roller-fresh-asphalt
 14840752 cte-drill-auger-soil
 15743467 cte-piling-rig-vertical
-26107204 cte-concrete-pour-pit-rebar
-26107201 cte-worker-hose-foundation
-34842259 cte-worker-kneels-concrete
-2469 cte-concrete-chute-closeup
 37121398 cte-power-trowel-slab
