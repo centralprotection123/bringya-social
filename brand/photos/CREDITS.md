@@ -53,3 +53,9 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cenlabs-winter-trees-blue.jpg: https://www.pexels.com/photo/10967302/
 - cenlabs-winter-forest-sunset.jpg: https://www.pexels.com/photo/19942402/
 - cenlabs-office-colleagues.jpg: https://www.pexels.com/photo/8297569/
+- cenlabs-water-pipette.jpg: https://www.pexels.com/photo/954583/
+- cenlabs-test-tubes-hands.jpg: https://www.pexels.com/photo/3735747/
+- cenlabs-soil-hands.jpg: https://www.pexels.com/photo/8543583/
+- cenlabs-worker-earmuffs.jpg: https://www.pexels.com/photo/8960995/
+- cenlabs-welder-smoke.jpg: https://www.pexels.com/photo/2760344/
+- cenlabs-concrete-test.jpg: https://www.pexels.com/photo/31945566/
