@@ -2,12 +2,12 @@
 import pathlib
 OUT = pathlib.Path(__file__).parent.parent / "build" / "ads-v2"
 A = "../../brand"
-NAVY, BLUE, LIME, INK = "#0B1B4D", "#154CFE", "#DDFB33", "#06102E"
+NAVY, BLUE, LIME, INK = "#0A1640", "#154CFE", "#DCFC33", "#0A1640"
 
 BASE = """
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:%(H)dpx;overflow:hidden}
-body{font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
+body{font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased;text-rendering:geometricPrecision}
 .c{position:relative;width:1080px;height:%(H)dpx;overflow:hidden}
 .abs{position:absolute}
 .logo{position:absolute;left:72px;top:%(T)dpx;z-index:20}

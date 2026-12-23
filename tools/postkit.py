@@ -9,11 +9,11 @@ Each returns full HTML. Paths are relative to posts/<date>/.
 A = "../../brand"
 BADGES = ('<div class="stores"><span class="sb"><small>Download on the</small>App Store</span>'
           '<span class="sb"><small>Get it on</small>Google Play</span></div>')
-NAVY, BLUE, LIME, LIGHT = "#0B1B4D", "#154CFE", "#DDFB33", "#F4F7FF"
+NAVY, BLUE, LIME, LIGHT = "#0B1B4D", "#154CFE", "#DCFC33", "#F4F7FF"
 CSS = """
 *{box-sizing:border-box;margin:0;padding:0}
 html,body{width:1080px;height:%(H)dpx;overflow:hidden}
-body{font-family:Inter,sans-serif;-webkit-font-smoothing:antialiased}
+body{font-family:"DM Sans",sans-serif;-webkit-font-smoothing:antialiased}
 .c{position:relative;width:1080px;height:%(H)dpx;overflow:hidden;background:var(--bg);color:var(--ink)}
 .abs{position:absolute}
 .photo{position:absolute;object-fit:cover}
