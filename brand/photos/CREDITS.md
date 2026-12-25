@@ -64,3 +64,7 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cte-drill-auger-soil.jpg: https://www.pexels.com/photo/14840752/
 - cte-piling-rig-vertical.jpg: https://www.pexels.com/photo/15743467/
 - cte-power-trowel-slab.jpg: https://www.pexels.com/photo/37121398/
+- cenlabs-snow-shovel-a.jpg: https://www.pexels.com/photo/6952450/
+- cenlabs-snow-shovel-b.jpg: https://www.pexels.com/photo/6952505/
+- cenlabs-snow-shovel-c.jpg: https://www.pexels.com/photo/6952504/
+- cenlabs-snow-shovel-d.jpg: https://www.pexels.com/photo/6952452/
