@@ -46,3 +46,7 @@
 14840752 cte-drill-auger-soil
 15743467 cte-piling-rig-vertical
 37121398 cte-power-trowel-slab
+6952450 cenlabs-snow-shovel-a
+6952505 cenlabs-snow-shovel-b
+6952504 cenlabs-snow-shovel-c
+6952452 cenlabs-snow-shovel-d
