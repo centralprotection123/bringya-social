@@ -10,7 +10,7 @@ brands/central-protection/log docs). Never reuse a photo within 21 days. Unused 
 - cps-guard-smiling-outdoor.jpg / cps-guard-smiling-graded.jpg - smiling woman, green background (summer; graded = desaturated)
 - cps-guard-cap-outdoor.jpg / cps-guard-cap-graded.jpg / cps-guard-cap-outdoor-2.jpg - guard with SECURITY cap, hands on vest
 - cps-guard-cap-arms-crossed.jpg - same guard, arms crossed (summer greens)
-- cps-guard-arms-crossed-outdoor.jpg - guard arms crossed (summer greens)
+- cps-guard-arms-crossed-outdoor.jpg - guard arms crossed (summer greens); cps-guard-arms-crossed-outdoor-graded.jpg = greens toned down for winter
 - cps-guard-smiling-building.jpg - smiling guard, parking lot + residential/condo-style building (summer); cps-guard-smiling-building-graded.jpg = greens toned down for winter
 - cps-guard-site-fence.jpg - guard with glasses at construction fence
 - cps-guard-mall-portrait-glasses.jpg - guard in mall (retail)
@@ -23,7 +23,7 @@ brands/central-protection/log docs). Never reuse a photo within 21 days. Unused 
 - cps-guard-truck-door.jpg - woman guard at SECURITY truck door
 - cps-guard-truck-vest.jpg / cps-guard-vehicle-door.jpg - guard leaning on patrol truck
 - cps-guard-truck-logo-blond.jpg / cps-guard-truck-woman-blonde.jpg / cps-guard-truck-woman-logo.jpg - guard at truck with CPS logo
-- cps-guard-driving-windshield.jpg / cps-guard-driving-patrol.jpg - guard driving (mobile patrol); cps-guard-driving-windshield-graded.jpg = greens desaturated for winter
+- cps-guard-driving-windshield.jpg / cps-guard-driving-patrol.jpg - guard driving (mobile patrol); cps-guard-driving-windshield-graded.jpg / cps-guard-driving-patrol-graded.jpg = greens desaturated for winter
 - cps-guard-in-truck-seat.jpg / cps-guard-truck-seat-side.jpg / cps-guard-truck-window.jpg - guard seated in patrol truck
 ## Teams
 - cps-team-truck-garage.jpg / cps-team-five-truck-2.jpg / cps-team-five-caps-truck.jpg / cps-team-radio-truck.jpg - 5 guards with patrol truck, parkade
