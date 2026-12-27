@@ -68,3 +68,8 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cenlabs-snow-shovel-b.jpg: https://www.pexels.com/photo/6952505/
 - cenlabs-snow-shovel-c.jpg: https://www.pexels.com/photo/6952504/
 - cenlabs-snow-shovel-d.jpg: https://www.pexels.com/photo/6952452/
+- cte-reno-interior-a.jpg: https://www.pexels.com/photo/4756490/
+- cte-reno-interior-b.jpg: https://www.pexels.com/photo/4756489/
+- cte-reno-worker.jpg: https://www.pexels.com/photo/32990521/
+- cte-reno-major.jpg: https://www.pexels.com/photo/15798781/
+- cte-old-building.jpg: https://www.pexels.com/photo/1411408/
