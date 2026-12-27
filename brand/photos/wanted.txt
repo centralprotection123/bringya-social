@@ -55,7 +55,3 @@
 19891668 cenlabs-truck-winter-a
 22045929 cenlabs-truck-winter-b
 21366138 cenlabs-concrete-saw
-27099095 cenlabs-truck-t680
-13961751 cenlabs-trucks-row
-35501714 cenlabs-trucks-aerial
-35097902 cenlabs-trucks-sunset
