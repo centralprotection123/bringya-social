@@ -70,3 +70,9 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cenlabs-snow-shovel-d.jpg: https://www.pexels.com/photo/6952452/
 - cte-reno-interior-a.jpg: https://www.pexels.com/photo/4756490/
 - cte-reno-interior-b.jpg: https://www.pexels.com/photo/4756489/
+- cenlabs-truck-winter-a.jpg: https://www.pexels.com/photo/19891668/
+- cenlabs-truck-winter-b.jpg: https://www.pexels.com/photo/22045929/
+- cenlabs-truck-white-road.jpg: https://www.pexels.com/photo/12261472/
+- cenlabs-trucks-forest-hill.jpg: https://www.pexels.com/photo/20560700/
+- cenlabs-concrete-saw.jpg: https://www.pexels.com/photo/21366138/
+- cenlabs-mask-road-tool.jpg: https://www.pexels.com/photo/7562952/
