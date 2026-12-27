@@ -76,3 +76,7 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cenlabs-trucks-forest-hill.jpg: https://www.pexels.com/photo/20560700/
 - cenlabs-concrete-saw.jpg: https://www.pexels.com/photo/21366138/
 - cenlabs-mask-road-tool.jpg: https://www.pexels.com/photo/7562952/
+- cenlabs-truck-t680.jpg: https://www.pexels.com/photo/27099095/
+- cenlabs-trucks-row.jpg: https://www.pexels.com/photo/13961751/
+- cenlabs-trucks-aerial.jpg: https://www.pexels.com/photo/35501714/
+- cenlabs-trucks-sunset.jpg: https://www.pexels.com/photo/35097902/
