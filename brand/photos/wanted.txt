@@ -52,3 +52,9 @@
 6952452 cenlabs-snow-shovel-d
 4756490 cte-reno-interior-a
 4756489 cte-reno-interior-b
+19891668 cenlabs-truck-winter-a
+22045929 cenlabs-truck-winter-b
+12261472 cenlabs-truck-white-road
+20560700 cenlabs-trucks-forest-hill
+21366138 cenlabs-concrete-saw
+7562952 cenlabs-mask-road-tool
