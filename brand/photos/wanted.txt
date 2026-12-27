@@ -50,3 +50,8 @@
 6952505 cenlabs-snow-shovel-b
 6952504 cenlabs-snow-shovel-c
 6952452 cenlabs-snow-shovel-d
+4756490 cte-reno-interior-a
+4756489 cte-reno-interior-b
+32990521 cte-reno-worker
+15798781 cte-reno-major
+1411408 cte-old-building
