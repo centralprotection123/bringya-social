@@ -55,3 +55,7 @@
 19891668 cenlabs-truck-winter-a
 22045929 cenlabs-truck-winter-b
 21366138 cenlabs-concrete-saw
+30749458 cte-duct-industrial-interior
+8297856 cte-duct-building
+11538226 cte-duct-white
+32032996 cte-duct-ventilation-close
