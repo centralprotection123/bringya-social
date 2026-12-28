@@ -59,3 +59,8 @@
 8297856 cte-duct-building
 11538226 cte-duct-white
 32032996 cte-duct-ventilation-close
+928854 cenlabs-water-glass-a
+7656756 cenlabs-water-glass-b
+2101147 cenlabs-water-glass-c
+34888493 cenlabs-winter-farm-a
+11196789 cenlabs-winter-farm-b
