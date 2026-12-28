@@ -84,3 +84,8 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cte-duct-building.jpg: https://www.pexels.com/photo/8297856/
 - cte-duct-white.jpg: https://www.pexels.com/photo/11538226/
 - cte-duct-ventilation-close.jpg: https://www.pexels.com/photo/32032996/
+- cenlabs-water-glass-a.jpg: https://www.pexels.com/photo/928854/
+- cenlabs-water-glass-b.jpg: https://www.pexels.com/photo/7656756/
+- cenlabs-water-glass-c.jpg: https://www.pexels.com/photo/2101147/
+- cenlabs-winter-farm-a.jpg: https://www.pexels.com/photo/34888493/
+- cenlabs-winter-farm-b.jpg: https://www.pexels.com/photo/11196789/
