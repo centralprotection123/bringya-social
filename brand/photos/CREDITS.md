@@ -80,3 +80,7 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cenlabs-trucks-row.jpg: https://www.pexels.com/photo/13961751/
 - cenlabs-trucks-aerial.jpg: https://www.pexels.com/photo/35501714/
 - cenlabs-trucks-sunset.jpg: https://www.pexels.com/photo/35097902/
+- cte-duct-industrial-interior.jpg: https://www.pexels.com/photo/30749458/
+- cte-duct-building.jpg: https://www.pexels.com/photo/8297856/
+- cte-duct-white.jpg: https://www.pexels.com/photo/11538226/
+- cte-duct-ventilation-close.jpg: https://www.pexels.com/photo/32032996/
