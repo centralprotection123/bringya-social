@@ -92,3 +92,8 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cte-welder-c.jpg: https://www.pexels.com/photo/26864252/
 - cte-welder-d.jpg: https://www.pexels.com/photo/5362681/
 - cte-welder-e.jpg: https://www.pexels.com/photo/8555598/
+- cenlabs-warehouse-man-boxes.jpg: https://www.pexels.com/photo/8069548/
+- cenlabs-warehouse-corridor.jpg: https://www.pexels.com/photo/4484073/
+- cenlabs-warehouse-men-working.jpg: https://www.pexels.com/photo/4481256/
+- cenlabs-warehouse-tablet.jpg: https://www.pexels.com/photo/4484076/
+- cenlabs-warehouse-scanning.jpg: https://www.pexels.com/photo/4483942/
