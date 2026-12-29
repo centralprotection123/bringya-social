@@ -67,3 +67,8 @@
 26864252 cte-welder-c
 5362681 cte-welder-d
 8555598 cte-welder-e
+8069548 cenlabs-warehouse-man-boxes
+4484073 cenlabs-warehouse-corridor
+4481256 cenlabs-warehouse-men-working
+4484076 cenlabs-warehouse-tablet
+4483942 cenlabs-warehouse-scanning
