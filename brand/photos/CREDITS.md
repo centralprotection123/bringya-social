@@ -89,3 +89,9 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cenlabs-water-glass-c.jpg: https://www.pexels.com/photo/2101147/
 - cenlabs-winter-farm-a.jpg: https://www.pexels.com/photo/34888493/
 - cenlabs-winter-farm-b.jpg: https://www.pexels.com/photo/11196789/
+- cte-welder-a.jpg: https://www.pexels.com/photo/39712850/
+- cte-welder-b.jpg: https://www.pexels.com/photo/39712846/
+- cte-welder-c.jpg: https://www.pexels.com/photo/26864252/
+- cte-welder-d.jpg: https://www.pexels.com/photo/5362681/
+- cte-welder-e.jpg: https://www.pexels.com/photo/8555598/
+- cte-welder-f.jpg: https://www.pexels.com/photo/31349534/
