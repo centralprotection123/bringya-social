@@ -64,9 +64,6 @@
 2101147 cenlabs-water-glass-c
 34888493 cenlabs-winter-farm-a
 11196789 cenlabs-winter-farm-b
-39712850 cte-welder-a
-39712846 cte-welder-b
 26864252 cte-welder-c
 5362681 cte-welder-d
 8555598 cte-welder-e
-31349534 cte-welder-f
