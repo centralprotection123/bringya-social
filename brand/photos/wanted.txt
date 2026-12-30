@@ -73,3 +73,9 @@
 4483942 cenlabs-warehouse-scanning
 34295406 cte-tap-a
 9756161 cte-tap-b
+39712846 cenlabs-welder-a
+39712850 cenlabs-welder-b
+31349534 cenlabs-welder-c
+35635220 cenlabs-welder-d
+35635224 cenlabs-welder-e
+30384144 cenlabs-welder-f
