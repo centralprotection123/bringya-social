@@ -73,5 +73,3 @@
 4483942 cenlabs-warehouse-scanning
 34295406 cte-tap-a
 9756161 cte-tap-b
-13638104 cte-tap-c
-35016079 cte-tap-d
