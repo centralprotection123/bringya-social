@@ -100,3 +100,9 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cte-tap-b.jpg: https://www.pexels.com/photo/9756161/
 - cte-tap-c.jpg: https://www.pexels.com/photo/13638104/
 - cte-tap-d.jpg: https://www.pexels.com/photo/35016079/
+- cenlabs-welder-a.jpg: https://www.pexels.com/photo/39712846/
+- cenlabs-welder-b.jpg: https://www.pexels.com/photo/39712850/
+- cenlabs-welder-c.jpg: https://www.pexels.com/photo/31349534/
+- cenlabs-welder-d.jpg: https://www.pexels.com/photo/35635220/
+- cenlabs-welder-e.jpg: https://www.pexels.com/photo/35635224/
+- cenlabs-welder-f.jpg: https://www.pexels.com/photo/30384144/
