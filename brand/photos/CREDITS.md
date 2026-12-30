@@ -96,3 +96,7 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cenlabs-warehouse-men-working.jpg: https://www.pexels.com/photo/4481256/
 - cenlabs-warehouse-tablet.jpg: https://www.pexels.com/photo/4484076/
 - cenlabs-warehouse-scanning.jpg: https://www.pexels.com/photo/4483942/
+- cte-tap-a.jpg: https://www.pexels.com/photo/34295406/
+- cte-tap-b.jpg: https://www.pexels.com/photo/9756161/
+- cte-tap-c.jpg: https://www.pexels.com/photo/13638104/
+- cte-tap-d.jpg: https://www.pexels.com/photo/35016079/
