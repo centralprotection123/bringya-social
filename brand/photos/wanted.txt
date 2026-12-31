@@ -79,3 +79,7 @@
 35635220 cenlabs-welder-d
 35635224 cenlabs-welder-e
 30384144 cenlabs-welder-f
+28871388 cenlabs-sunrise-mountain-a
+35666271 cenlabs-sunrise-mountain-b
+35507678 cenlabs-sunrise-snow-a
+552791 cenlabs-sunrise-snow-b
