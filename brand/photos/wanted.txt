@@ -79,3 +79,4 @@
 35635220 cenlabs-welder-d
 35635224 cenlabs-welder-e
 30384144 cenlabs-welder-f
+10884323 cte-excavator-snow
