@@ -106,3 +106,7 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cenlabs-welder-d.jpg: https://www.pexels.com/photo/35635220/
 - cenlabs-welder-e.jpg: https://www.pexels.com/photo/35635224/
 - cenlabs-welder-f.jpg: https://www.pexels.com/photo/30384144/
+- cenlabs-sunrise-mountain-a.jpg: https://www.pexels.com/photo/28871388/
+- cenlabs-sunrise-mountain-b.jpg: https://www.pexels.com/photo/35666271/
+- cenlabs-sunrise-snow-a.jpg: https://www.pexels.com/photo/35507678/
+- cenlabs-sunrise-snow-b.jpg: https://www.pexels.com/photo/552791/
