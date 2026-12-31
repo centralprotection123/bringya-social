@@ -106,3 +106,4 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cenlabs-welder-d.jpg: https://www.pexels.com/photo/35635220/
 - cenlabs-welder-e.jpg: https://www.pexels.com/photo/35635224/
 - cenlabs-welder-f.jpg: https://www.pexels.com/photo/30384144/
+- cte-excavator-snow.jpg: https://www.pexels.com/photo/10884323/
