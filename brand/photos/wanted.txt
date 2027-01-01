@@ -87,3 +87,10 @@
 13942919 cte-crane-site-a
 18980002 cte-crane-cloudy
 11376668 cte-crane-site-c
+18905793 cenlabs-oil-a
+16952913 cenlabs-oil-b
+39638254 cenlabs-oil-c
+15932321 cenlabs-oil-d
+255552 cenlabs-oil-e
+16862261 cenlabs-oil-f
+16368435 cenlabs-oil-g
