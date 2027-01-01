@@ -110,3 +110,10 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cenlabs-sunrise-mountain-b.jpg: https://www.pexels.com/photo/35666271/
 - cenlabs-sunrise-snow-a.jpg: https://www.pexels.com/photo/35507678/
 - cenlabs-sunrise-snow-b.jpg: https://www.pexels.com/photo/552791/
+- cte-snow-machine.jpg: https://www.pexels.com/photo/4170184/
+- cte-truck-crane.jpg: https://www.pexels.com/photo/13449424/
+- cte-crane-site-a.jpg: https://www.pexels.com/photo/13942919/
+- cte-crane-site-b.jpg: https://www.pexels.com/photo/33488902/
+- cte-crane-yellow.jpg: https://www.pexels.com/photo/14169558/
+- cte-crane-cloudy.jpg: https://www.pexels.com/photo/18980002/
+- cte-crane-site-c.jpg: https://www.pexels.com/photo/11376668/
