@@ -83,3 +83,10 @@
 35666271 cenlabs-sunrise-mountain-b
 35507678 cenlabs-sunrise-snow-a
 552791 cenlabs-sunrise-snow-b
+4170184 cte-snow-machine
+13449424 cte-truck-crane
+13942919 cte-crane-site-a
+33488902 cte-crane-site-b
+14169558 cte-crane-yellow
+18980002 cte-crane-cloudy
+11376668 cte-crane-site-c
