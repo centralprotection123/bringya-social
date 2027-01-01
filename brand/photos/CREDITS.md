@@ -114,3 +114,10 @@ Free stock photos from Pexels (pexels.com/license: free for commercial use, no a
 - cte-crane-site-a.jpg: https://www.pexels.com/photo/13942919/
 - cte-crane-cloudy.jpg: https://www.pexels.com/photo/18980002/
 - cte-crane-site-c.jpg: https://www.pexels.com/photo/11376668/
+- cenlabs-oil-a.jpg: https://www.pexels.com/photo/18905793/
+- cenlabs-oil-b.jpg: https://www.pexels.com/photo/16952913/
+- cenlabs-oil-c.jpg: https://www.pexels.com/photo/39638254/
+- cenlabs-oil-d.jpg: https://www.pexels.com/photo/15932321/
+- cenlabs-oil-e.jpg: https://www.pexels.com/photo/255552/
+- cenlabs-oil-f.jpg: https://www.pexels.com/photo/16862261/
+- cenlabs-oil-g.jpg: https://www.pexels.com/photo/16368435/
